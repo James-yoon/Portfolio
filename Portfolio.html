@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>윤명수 | 로보틱스 조립생산 직무 기술 포트폴리오</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Pretendard', 'Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            slatebg: '#0B1120',
+            carddark: '#111827',
+            accent: '#06B6D4',
+            ambertech: '#F59E0B',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root {
+      color-scheme: light;
+    }
+    html.dark {
+      color-scheme: dark;
+    }
+    body {
+      font-family: 'Pretendard', 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    .grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(6, 182, 212, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(6, 182, 212, 0.06) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    html:not(.dark) .grid-bg {
+      background-color: #f8fafc;
+      background-image:
+        radial-gradient(at 15% 0%, rgba(6, 182, 212, 0.09) 0px, transparent 45%),
+        radial-gradient(at 85% 5%, rgba(59, 130, 246, 0.07) 0px, transparent 40%),
+        linear-gradient(to right, rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+    }
+    .modal-backdrop {
+      backdrop-filter: blur(8px);
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .print-break-avoid {
+        break-inside: avoid;
+      }
+      .dark .bg-slatebg,
+      .dark .bg-carddark,
+      .dark .bg-slate-900\/80,
+      .dark .bg-slate-900\/60,
+      .dark .bg-slate-800\/70 {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        border-color: #cbd5e1 !important;
+      }
+      .dark .text-slate-100,
+      .dark .text-slate-200,
+      .dark .text-slate-300,
+      .dark .text-white {
+        color: #0f172a !important;
+      }
+      .dark .text-slate-400 {
+        color: #475569 !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slatebg dark:text-slate-100 antialiased transition-colors duration-200 selection:bg-cyan-500/30">
+
+  <!-- Top Navigation -->
+  <header class="no-print sticky top-0 z-40 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/85 dark:bg-slatebg/85 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-2.5 shrink-0 group">
+        <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-cyan-500 to-blue-600 text-white font-mono font-bold text-sm flex items-center justify-center shadow-sm shadow-cyan-500/20">
+          YM
+        </div>
+        <div class="leading-tight">
+          <div class="font-bold text-sm sm:text-base tracking-tight text-slate-900 dark:text-white group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors">윤명수</div>
+          <div class="text-[11px] font-mono text-slate-500 dark:text-slate-400 hidden sm:block">ROBOTICS ASSEMBLY &amp; AUTOMATION</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-1 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#strengths" class="px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">직무적합성</a>
+        <a href="#projects" class="px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">프로젝트</a>
+        <a href="#career" class="px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">경력·자격</a>
+        <a href="#skills" class="px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">기술스택</a>
+        <a href="#resume-brief" class="px-3 py-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800/70 hover:text-cyan-600 dark:hover:text-cyan-400 transition-colors">1장 요약</a>
+      </nav>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="themeToggleBtn" type="button" aria-label="테마 전환" class="p-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:border-cyan-500 transition-colors">
+          <i id="themeIconSun" data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
+          <i id="themeIconMoon" data-lucide="moon" class="w-4 h-4 block dark:hidden"></i>
+        </button>
+        <button id="printBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-cyan-600 hover:bg-cyan-500 text-white text-xs sm:text-sm font-semibold shadow-sm transition-colors">
+          <i data-lucide="printer" class="w-4 h-4"></i>
+          <span>PDF 인쇄</span>
+        </button>
+        <button id="mobileMenuBtn" type="button" aria-label="메뉴 열기" class="md:hidden p-2 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300">
+          <i data-lucide="menu" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 py-3 space-y-1">
+      <a href="#strengths" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">직무적합성</a>
+      <a href="#projects" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">핵심 프로젝트 (STAR-L)</a>
+      <a href="#career" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">경력·학력·자격</a>
+      <a href="#skills" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">기술스택 &amp; 적용 근거</a>
+      <a href="#resume-brief" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">경력기술서 1장 요약</a>
+    </div>
+  </header>
+
+  <main id="top" class="grid-bg">
+    <!-- Hero Section -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-10 pb-8 sm:pt-14 sm:pb-10">
+      <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-carddark/95 p-6 sm:p-8 lg:p-10 shadow-sm">
+        <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-6">
+          <div class="space-y-4 max-w-3xl">
+            <div class="inline-flex flex-wrap items-center gap-2">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-semibold bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 border border-cyan-500/30">
+                <span class="w-2 h-2 rounded-full bg-cyan-500 animate-pulse"></span>
+                ROBOTICS ASSEMBLY &amp; PRODUCTION
+              </span>
+              <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                제조 조립 · 설비 OP · PLC · AI 융합
+              </span>
+            </div>
+
+            <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight leading-snug break-keep text-slate-900 dark:text-white">
+              현장 정밀 조립 <span class="text-cyan-600 dark:text-cyan-400">5년 9개월</span>의 손기술에<br class="hidden sm:inline" />
+              <span class="text-amber-600 dark:text-amber-400">PLC · 디지털 트윈 · AI</span>를 더한 로보틱스 조립생산 인재
+            </h1>
+
+            <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+              자동차 헤드램프 정밀 조립(2년 9개월), 디스플레이·제철소 설비 OP 및 보수 실무로 다진 제조 현장 감각 위에
+              대한상공회의소 부산인력개발원 PLC·로봇·AI 융합 프로젝트를 완수했습니다. 단순 조립을 넘어
+              <strong class="text-slate-900 dark:text-white">로봇 본체·전장 조립부터 EOL 특성검사, 자동화 설비 알람 대응까지</strong> 수행하는 현장형 엔지니어 <strong class="text-slate-900 dark:text-white">윤명수</strong>입니다.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-2.5 pt-1 text-xs sm:text-sm">
+              <a href="https://github.com/intel7-team2/digital-twin-b" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-slate-900 dark:bg-slate-800 hover:bg-slate-800 dark:hover:bg-slate-700 text-white font-medium border border-slate-700 transition-colors">
+                <i data-lucide="github" class="w-4 h-4 text-cyan-400"></i>
+                <span>digital-twin-b (PLC·디지털트윈)</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5 opacity-70"></i>
+              </a>
+              <a href="https://github.com/intel7-smart-parking-ai/smart-parking-ai" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200 font-medium border border-slate-300 dark:border-slate-700 transition-colors">
+                <i data-lucide="github" class="w-4 h-4 text-amber-500"></i>
+                <span>smart-parking-ai (AI·관제)</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5 opacity-70"></i>
+              </a>
+              <button id="scrollToBriefBtn" type="button" class="no-print inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-cyan-500/10 hover:bg-cyan-500/20 text-cyan-700 dark:text-cyan-300 font-semibold border border-cyan-500/30 transition-colors">
+                <i data-lucide="file-text" class="w-4 h-4"></i>
+                <span>채용담당자용 1장 요약 보기</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Profile Summary Card (No PII) -->
+          <div class="lg:w-72 shrink-0 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/90 dark:bg-slate-900/70 p-4 space-y-3">
+            <div class="flex items-center gap-3 pb-3 border-b border-slate-200 dark:border-slate-800">
+              <div class="w-12 h-12 shrink-0 rounded-xl bg-gradient-to-br from-cyan-500/20 to-blue-600/20 border border-cyan-500/40 flex items-center justify-center font-mono font-bold text-base text-cyan-700 dark:text-cyan-300">
+                YM
+              </div>
+              <div>
+                <div class="text-sm font-bold text-slate-900 dark:text-white">윤명수</div>
+                <div class="text-xs font-mono text-slate-500 dark:text-slate-400">Robotics Assembly &amp; Production</div>
+              </div>
+            </div>
+            <dl class="space-y-2 text-xs">
+              <div class="flex items-center justify-between gap-2">
+                <dt class="text-slate-500 dark:text-slate-400 flex items-center gap-1.5"><i data-lucide="briefcase" class="w-3.5 h-3.5 text-cyan-500"></i>실무경력</dt>
+                <dd class="font-medium text-slate-800 dark:text-slate-200 text-right">제조·설비 OP 총 5년 9개월</dd>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <dt class="text-slate-500 dark:text-slate-400 flex items-center gap-1.5"><i data-lucide="graduation-cap" class="w-3.5 h-3.5 text-cyan-500"></i>최종학력</dt>
+                <dd class="font-medium text-slate-800 dark:text-slate-200 text-right">영진전문대 반도체전자 (4.12/4.5)</dd>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <dt class="text-slate-500 dark:text-slate-400 flex items-center gap-1.5"><i data-lucide="award" class="w-3.5 h-3.5 text-amber-500"></i>자격증</dt>
+                <dd class="font-medium text-slate-800 dark:text-slate-200 text-right">승강기기능사 · 화학물질취급 L3</dd>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <dt class="text-slate-500 dark:text-slate-400 flex items-center gap-1.5"><i data-lucide="cpu" class="w-3.5 h-3.5 text-emerald-500"></i>전문교육</dt>
+                <dd class="font-medium text-slate-800 dark:text-slate-200 text-right">부산인력개발원 PLC·로봇·AI</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <!-- 4-Column KPI Bento Strip -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mt-7 pt-7 border-t border-slate-200 dark:border-slate-800">
+          <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 p-4 sm:p-5">
+            <div class="text-xs font-semibold text-slate-500 dark:text-slate-400">제조·설비 현장 경력</div>
+            <div class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight tabular-nums text-cyan-600 dark:text-cyan-400">5년 9개월</div>
+            <p class="mt-1.5 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">헤드램프 조립 2년 9개월 · 설비 OP 10개월 · 생산 2년 2개월</p>
+          </div>
+          <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 p-4 sm:p-5">
+            <div class="text-xs font-semibold text-slate-500 dark:text-slate-400">PLC · OPC 자동화 규모</div>
+            <div class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight tabular-nums text-amber-600 dark:text-amber-400">291회로</div>
+            <p class="mt-1.5 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">GX Works2 2,889스텝 · MX OPC 634태그 · 6팩 실연동 통과</p>
+          </div>
+          <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 p-4 sm:p-5">
+            <div class="text-xs font-semibold text-slate-500 dark:text-slate-400">AI 관제 통합 검증</div>
+            <div class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight tabular-nums text-emerald-600 dark:text-emerald-400">350개 통과</div>
+            <p class="mt-1.5 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Docker 3개 서비스 통합 테스트 통과 · 6인 협업 611 커밋</p>
+          </div>
+          <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 p-4 sm:p-5">
+            <div class="text-xs font-semibold text-slate-500 dark:text-slate-400">전기전자·반도체 기반</div>
+            <div class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight tabular-nums text-indigo-600 dark:text-indigo-400">4.12<span class="text-lg sm:text-xl font-semibold text-slate-400 dark:text-slate-500"> / 4.5</span></div>
+            <p class="mt-1.5 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">영진전문대 반도체전자계열 졸업 · 현대공고 전기전자과</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Robotics Assembly & Production Fit Section -->
+    <section id="strengths" class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
+      <div class="mb-5">
+        <div class="text-xs font-mono font-semibold text-cyan-600 dark:text-cyan-400 uppercase tracking-wider">WHY ME FOR ROBOTICS ASSEMBLY</div>
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white mt-1">로보틱스 조립생산 직무 3대 핵심 경쟁력</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="print-break-avoid rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-carddark p-6 space-y-3">
+          <div class="w-10 h-10 rounded-xl bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 flex items-center justify-center">
+            <i data-lucide="wrench" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-base text-slate-900 dark:text-white">1. 정밀 기계·전장 조립 숙련도</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            정우(2년 1개월)와 정빈산업(8개월)에서 광학·전장 정밀 부품인 <strong>자동차 헤드램프 조립</strong>을 총 2년 9개월 수행했습니다. 전기전자고·반도체전자 전공 지식과 <strong>승강기기능사</strong> 자격이 더해져 로봇 구동부·하네스·제어함 조립에 즉시 투입 가능합니다.
+          </p>
+        </div>
+
+        <div class="print-break-avoid rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-carddark p-6 space-y-3">
+          <div class="w-10 h-10 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center">
+            <i data-lucide="cpu" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-base text-slate-900 dark:text-white">2. PLC · EOL 검사·디지털 트윈 이해</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            배터리 팩 후공정 디지털 트윈(Project B)에서 <strong>GX Works2(291회로), Pro-face WinGP HMI, RFID, 비전, AS/RS, 픽앤플레이스·팔레타이저</strong> 연동을 검증했습니다. 로봇 출하 전 EOL(End-of-Line) 기능검사와 지그 인터록 알람 대응에 강점이 있습니다.
+          </p>
+        </div>
+
+        <div class="print-break-avoid rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-carddark p-6 space-y-3">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
+            <i data-lucide="shield-check" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-base text-slate-900 dark:text-white">3. 설비 OP · 안전 보수 · AI 품질 마인드</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            <strong>LG디스플레이 설비 OP(7개월)</strong>와 <strong>현대제철 가스설비 확인·보수(3개월)</strong>, 화학물질취급관리_L3 취득으로 철저한 안전 습관을 갖췄으며, LED 이상 감지 AI와 FastAPI 관제 구축 경험을 통해 스마트 팩토리 품질·MES 협업이 가능합니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Projects Section (STAR-L + Troubleshooting) -->
+    <section id="projects" class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+        <div>
+          <div class="text-xs font-mono font-semibold text-cyan-600 dark:text-cyan-400 uppercase tracking-wider">STAR-L CASE STUDIES &amp; TROUBLESHOOTING</div>
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white mt-1">핵심 프로젝트 &amp; 실무 케이스 스터디</h2>
+          <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">카드를 클릭하면 STAR-L 전체 분석, 시스템 아키텍처 다이어그램, 트러블슈팅 로그를 확인할 수 있습니다.</p>
+        </div>
+
+        <!-- Filter Chips -->
+        <div id="projectFilters" class="no-print flex flex-wrap gap-2">
+          <button type="button" data-filter="all" class="filter-chip px-3 py-1.5 rounded-full text-xs font-semibold border transition-colors bg-cyan-600 text-white border-cyan-600">전체 (3)</button>
+          <button type="button" data-filter="plc" class="filter-chip px-3 py-1.5 rounded-full text-xs font-semibold border transition-colors bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-300 dark:border-slate-700 hover:border-cyan-500">PLC / 디지털 트윈</button>
+          <button type="button" data-filter="ai" class="filter-chip px-3 py-1.5 rounded-full text-xs font-semibold border transition-colors bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-300 dark:border-slate-700 hover:border-cyan-500">AI / 백엔드</button>
+          <button type="button" data-filter="field" class="filter-chip px-3 py-1.5 rounded-full text-xs font-semibold border transition-colors bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-300 dark:border-slate-700 hover:border-cyan-500">현장 조립 / 설비</button>
+        </div>
+      </div>
+
+      <div id="projectGrid" class="grid grid-cols-1 lg:grid-cols-3 gap-5"></div>
+    </section>
+
+    <!-- Career, Education & Certifications Timeline -->
+    <section id="career" class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+        <div>
+          <div class="text-xs font-mono font-semibold text-cyan-600 dark:text-cyan-400 uppercase tracking-wider">EXPERIENCE &amp; CREDENTIALS</div>
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white mt-1">현장 경력 및 학력 · 교육 · 자격</h2>
+        </div>
+
+        <div class="no-print inline-flex p-1 rounded-xl bg-slate-200/80 dark:bg-slate-800/80 border border-slate-300/60 dark:border-slate-700/60 self-start">
+          <button id="tabWorkBtn" type="button" class="px-4 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-colors bg-white dark:bg-slate-900 text-cyan-700 dark:text-cyan-300 shadow-sm">실무 경력 (5년 9개월)</button>
+          <button id="tabEduBtn" type="button" class="px-4 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-colors text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">학력 · 교육 · 자격증</button>
+        </div>
+      </div>
+
+      <!-- Work Experience Panel -->
+      <div id="panelWork" class="space-y-3">
+        <div class="print-break-avoid rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-carddark p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="tabular-nums text-xs font-semibold px-2.5 py-0.5 rounded bg-cyan-500/10 text-cyan-700 dark:text-cyan-300">2025.12 ~ 2026.02 (3개월)</span>
+              <span class="text-xs text-slate-500 dark:text-slate-400">충남 · 계약만료</span>
+            </div>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">현대제철 <span class="text-sm font-medium text-slate-500 dark:text-slate-400">· 가스설비팀 · 설비OP (1년차)</span></h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300">제철소 내 가스 설비 확인 및 보수 업무 수행 — 대형 플랜트 설비 점검 루틴과 안전 인터록 절차 체득</p>
+          </div>
+          <span class="shrink-0 self-start sm:self-center px-3 py-1 rounded-full text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">설비 점검·보수</span>
+        </div>
+
+        <div class="print-break-avoid rounded-2xl border border-cyan-500/30 dark:border-cyan-500/30 bg-white dark:bg-carddark p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="tabular-nums text-xs font-semibold px-2.5 py-0.5 rounded bg-amber-500/10 text-amber-700 dark:text-amber-300">2025.02 ~ 2025.09 (8개월)</span>
+              <span class="text-xs text-slate-500 dark:text-slate-400">울산 · 계약 기간 만료</span>
+            </div>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">정빈산업 <span class="text-sm font-medium text-slate-500 dark:text-slate-400">· 생산 · 기계조작원 (1년차)</span></h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300">자동차 헤드램프 정밀 조립 담당 — 광학·전장 부품 체결, 작업 표준(SOP) 준수 및 팀 협업 생산</p>
+          </div>
+          <span class="shrink-0 self-start sm:self-center px-3 py-1 rounded-full text-xs font-medium bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/30">핵심 조립 경력</span>
+        </div>
+
+        <div class="print-break-avoid rounded-2xl border border-cyan-500/30 dark:border-cyan-500/30 bg-white dark:bg-carddark p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="tabular-nums text-xs font-semibold px-2.5 py-0.5 rounded bg-amber-500/10 text-amber-700 dark:text-amber-300">2023.02 ~ 2025.02 (2년 1개월)</span>
+              <span class="text-xs text-slate-500 dark:text-slate-400">울산 · 계약만료</span>
+            </div>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">정우 <span class="text-sm font-medium text-slate-500 dark:text-slate-400">· 생산 · 기계조작원 (2년차)</span></h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300">자동차 헤드램프 조립 장기 수행 — 정빈산업과 합산 2년 9개월간 정밀 전장 부품 양산 조립 숙련</p>
+          </div>
+          <span class="shrink-0 self-start sm:self-center px-3 py-1 rounded-full text-xs font-medium bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/30">핵심 조립 경력</span>
+        </div>
+
+        <div class="print-break-avoid rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-carddark p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="tabular-nums text-xs font-semibold px-2.5 py-0.5 rounded bg-cyan-500/10 text-cyan-700 dark:text-cyan-300">2022.06 ~ 2022.12 (7개월)</span>
+              <span class="text-xs text-slate-500 dark:text-slate-400">인턴/수습/팀원</span>
+            </div>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">LG디스플레이 <span class="text-sm font-medium text-slate-500 dark:text-slate-400">· 설비OP</span></h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300">첨단 디스플레이 제조 라인 설비 오퍼레이션 — 정밀 자동화 설비 모니터링 및 클린룸 공정 규율 경험</p>
+          </div>
+          <span class="shrink-0 self-start sm:self-center px-3 py-1 rounded-full text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">자동화 설비 OP</span>
+        </div>
+
+        <div class="print-break-avoid rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-carddark p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="tabular-nums text-xs font-semibold px-2.5 py-0.5 rounded bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">2018.08 ~ 2020.09 (2년 2개월)</span>
+              <span class="text-xs text-slate-500 dark:text-slate-400">울산 · 산업기능요원 복무 만료</span>
+            </div>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">유피티 <span class="text-sm font-medium text-slate-500 dark:text-slate-400">· 생산 · 사원 (2년차)</span></h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300">자동차 바닥재 발포 생산 — 산업기능요원 복무 기간 성실 완수, 양산 라인 공정 관리 기초 확립</p>
+          </div>
+          <span class="shrink-0 self-start sm:self-center px-3 py-1 rounded-full text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">제조 양산</span>
+        </div>
+      </div>
+
+      <!-- Education, Training & Certifications Panel -->
+      <div id="panelEdu" class="hidden grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-carddark p-6 space-y-4">
+          <h3 class="font-bold text-base text-slate-900 dark:text-white flex items-center gap-2">
+            <i data-lucide="graduation-cap" class="w-5 h-5 text-cyan-500"></i>
+            학력 및 전문 교육
+          </h3>
+          <div class="space-y-4 border-l-2 border-cyan-500/30 pl-4">
+            <div>
+              <div class="text-xs font-semibold tabular-nums text-cyan-600 dark:text-cyan-400">2026.06.22 ~ 2026.12.24 · 전문 교육</div>
+              <div class="font-bold text-sm sm:text-base text-slate-900 dark:text-white mt-0.5">대한상공회의소 부산인력개발원</div>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1">PLC, 로봇 학습 및 AI와 각종 툴을 이용하여 3개의 관련 프로젝트 수행 (디지털 트윈·AI 통합관제 등)</p>
+            </div>
+            <div>
+              <div class="text-xs font-medium tabular-nums text-slate-500 dark:text-slate-400">2023.03 ~ 2025.02 · 졸업 (대구, 주간)</div>
+              <div class="font-bold text-sm sm:text-base text-slate-900 dark:text-white mt-0.5">영진전문대학 (2·3년제) 반도체전자계열</div>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1">학점 <strong class="text-cyan-600 dark:text-cyan-400">4.12 / 4.5</strong> — 반도체·전자 회로 및 공정 전문 지식 심화</p>
+            </div>
+            <div>
+              <div class="text-xs font-medium tabular-nums text-slate-500 dark:text-slate-400">2017.03 ~ 2022.02 · 졸업 (대구, 주간)</div>
+              <div class="font-bold text-sm sm:text-base text-slate-900 dark:text-white mt-0.5">영진전문대학 (2·3년제) ICT반도체전자계열</div>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1">학점 3.1 / 4.5</p>
+            </div>
+            <div>
+              <div class="text-xs font-medium tabular-nums text-slate-500 dark:text-slate-400">2014.03 ~ 2017.02 · 졸업</div>
+              <div class="font-bold text-sm sm:text-base text-slate-900 dark:text-white mt-0.5">현대공업고등학교 (특성화/마이스터고) 전기전자과</div>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-1">전기·전자 배선, 회로 기초 및 현장 실무 역량 함양</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-carddark p-6 space-y-4">
+          <h3 class="font-bold text-base text-slate-900 dark:text-white flex items-center gap-2">
+            <i data-lucide="award" class="w-5 h-5 text-amber-500"></i>
+            국가기술자격 및 현장 안전 인증
+          </h3>
+          <div class="space-y-3">
+            <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900/60 p-4">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-bold text-slate-900 dark:text-white">승강기기능사</span>
+                <span class="tabular-nums text-xs font-medium px-2 py-0.5 rounded bg-amber-500/10 text-amber-700 dark:text-amber-300">2016.07 최종합격</span>
+              </div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">한국산업인력공단</div>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-2">모터·감속기·센서·리미트 스위치·안전 인터록 등 기계/전기 복합 구동 시스템 조립 및 점검 원리 이해</p>
+            </div>
+
+            <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900/60 p-4">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-bold text-slate-900 dark:text-white">화학물질취급관리_L3</span>
+                <span class="tabular-nums text-xs font-medium px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-700 dark:text-emerald-300">2020.11 최종합격</span>
+              </div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">한국산업인력공단</div>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-2">제조 현장의 접착제·세정제·가스 등 유해물질 취급 안전 기준 준수 및 산업안전 리스크 예방</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack with Rationale (Why This Tech) -->
+    <section id="skills" class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
+      <div class="mb-5">
+        <div class="text-xs font-mono font-semibold text-cyan-600 dark:text-cyan-400 uppercase tracking-wider">TECHNICAL STACK &amp; RATIONALE</div>
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white mt-1">보유 기술 스택 및 로보틱스 조립생산 적용 근거</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="print-break-avoid rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-carddark p-5 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-sm text-cyan-600 dark:text-cyan-400">기계조립 · 설비OP · 가스설비</span>
+            <span class="text-[11px] font-medium tabular-nums px-2 py-0.5 rounded bg-cyan-500/10 text-cyan-700 dark:text-cyan-300">현장 실무 5년 9개월</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            <strong>적용 근거:</strong> 자동차 헤드램프 정밀 조립(2년 9개월), LG디스플레이 설비 OP, 현대제철 가스설비 보수 경험을 바탕으로 로봇 액추에이터·기구부·제어함 조립 및 설비 가동 안정화에 직접 기여합니다.
+          </p>
+        </div>
+
+        <div class="print-break-avoid rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-carddark p-5 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-sm text-amber-600 dark:text-amber-400">Mitsubishi PLC (GX Works2)</span>
+            <span class="text-[11px] font-medium tabular-nums px-2 py-0.5 rounded bg-amber-500/10 text-amber-700 dark:text-amber-300">291회로 · 2,889스텝</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            <strong>적용 근거:</strong> 디바이스 `1500~19FF` 블록, 비상정지, AS/RS 발열 LOCK 20초 인터록을 검증하여 조립 라인 PLC 시퀀스 및 알람 원인을 신속히 파악합니다.
+          </p>
+        </div>
+
+        <div class="print-break-avoid rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-carddark p-5 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-sm text-amber-600 dark:text-amber-400">Factory I/O · WinGP HMI</span>
+            <span class="text-[11px] font-medium tabular-nums px-2 py-0.5 rounded bg-amber-500/10 text-amber-700 dark:text-amber-300">634 OPC 태그</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            <strong>적용 근거:</strong> 실물 설비 투입 전 디지털 트윈 환경에서 RFID·크레인·픽앤플레이스·팔레타이저 동작과 Pro-face HMI 화면을 연동 검증해 공정 트러블을 사전 예방합니다.
+          </p>
+        </div>
+
+        <div class="print-break-avoid rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-carddark p-5 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-sm text-emerald-600 dark:text-emerald-400">MC Protocol 3E · Modbus TCP</span>
+            <span class="text-[11px] font-medium tabular-nums px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-700 dark:text-emerald-300">산업용 통신</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            <strong>적용 근거:</strong> `pymcprotocol` 기반 중계 서버(`hmi_mc_relay.py`) 및 OPC DA 통신으로 PLC와 PC 계측 엔진·DB를 연결해 로봇 EOL 테스트 데이터 수집 구조를 이해합니다.
+          </p>
+        </div>
+
+        <div class="print-break-avoid rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-carddark p-5 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-sm text-indigo-600 dark:text-indigo-400">Python · FastAPI · SQLite</span>
+            <span class="text-[11px] font-medium tabular-nums px-2 py-0.5 rounded bg-indigo-500/10 text-indigo-700 dark:text-indigo-300">계측·관제·정산</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            <strong>적용 근거:</strong> 특성검사 판정(`PASS/RETEST/NG`) DB 기록과 요금·결제·매출 집계 API(`backend/app/billing/`)를 구현해 생산 이력 추적(Traceability)과 MES 연동에 대응합니다.
+          </p>
+        </div>
+
+        <div class="print-break-avoid rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-carddark p-5 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="font-bold text-sm text-rose-600 dark:text-rose-400">AI Vision · Docker Compose</span>
+            <span class="text-[11px] font-medium tabular-nums px-2 py-0.5 rounded bg-rose-500/10 text-rose-700 dark:text-rose-300">350 테스트 통과</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            <strong>적용 근거:</strong> LED 모의 화재 인식 AI(데이터 수집~라벨링~학습~연동) 및 Docker 3개 서비스 통합 검증으로 자동화 비전 외관·상태등 검사 공정 협업이 가능합니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mode C: 1-Page Resume / Career Brief (Copyable) -->
+    <section id="resume-brief" class="max-w-6xl mx-auto px-4 sm:px-6 pt-8 pb-16">
+      <div class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-carddark p-6 sm:p-8 shadow-sm">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-slate-200 dark:border-slate-800">
+          <div>
+            <div class="text-xs font-mono font-semibold text-cyan-600 dark:text-cyan-400 uppercase tracking-wider">RESUME / CAREER SUMMARY (MODE C)</div>
+            <h2 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white mt-0.5">이력서·경력기술서 바로 붙여넣기용 1장 요약</h2>
+          </div>
+          <button id="copyBriefBtn" type="button" class="no-print inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-slate-900 dark:bg-cyan-600 hover:bg-slate-800 dark:hover:bg-cyan-500 text-white text-xs sm:text-sm font-semibold transition-colors self-start sm:self-auto">
+            <i data-lucide="copy" class="w-4 h-4"></i>
+            <span>요약 텍스트 복사</span>
+          </button>
+        </div>
+
+        <pre id="resumeBriefText" class="mt-4 p-4 sm:p-5 rounded-xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-800 text-xs sm:text-sm font-sans tabular-nums text-slate-700 dark:text-slate-200 whitespace-pre-wrap leading-relaxed overflow-x-auto">[지원자] 윤명수 | 로보틱스 조립생산 직무
+[핵심 요약] 총 5년 9개월 제조 조립·설비 OP 실무 경력(자동차 헤드램프 정밀 조립 2년 9개월, LG디스플레이 설비 OP, 현대제철 가스설비 보수) + 영진전문대 반도체전자계열(4.12/4.5) + 부산인력개발원 PLC·로봇·AI 프로젝트 완수
+
+1. 배터리 팩 후공정 디지털 트윈 구축 (github.com/intel7-team2/digital-twin-b)
+- 역할/협업: 6인 팀 프로젝트(46커밋) / PLC·HMI·Python 계측·공유 DB 통합 연동 검증
+- 핵심 스택: Mitsubishi GX Works2(291회로, 2,889스텝), Factory I/O, Pro-face WinGP, MX OPC Server(634태그), MC Protocol 3E, Python, SQLite
+- 문제 해결: WinGP MELSOFT 전용 드라이버 통신 불가 이슈를 Q/QnA Series Ethernet(MC 3E) + Python 중계 서버로 해결, 시뮬레이터 지연 대비 즉시정지 분리 및 박스 벨트 걸림 30초 지연 알람(M1958) 반영
+- 정량 성과: plc/v3 래더 기준 실제 PLC 6팩 연속 시나리오·비상정지·HMI·Python 계측 엔진·공유 DB 전 구간 연동 통과
+
+2. AI 기반 다중 주차장 통합관제 시스템 (github.com/intel7-smart-parking-ai/smart-parking-ai)
+- 역할/협업: 6인 팀(2026.11.02~11.13, 611커밋) / AI 모델 개발 3팀(2인 공동) LED 모의 화재 인식 AI 개발 + 요금·결제·매출 집계(backend/app/billing/) 단독 구현
+- 핵심 스택: Python 3.11, FastAPI, SQLite, Computer Vision AI, React+Vite, Docker Compose, Nginx
+- 문제 해결: 다중 AI 모듈의 카메라 중복 점유를 단일 공통 영상 입력 모듈로 통합하고 DB/공식 API 기반 조회로 데이터 정합성 확보
+- 정량 성과: Docker 3개 서비스 healthy 상태, Nginx 연동, 재시작 후 데이터 보존 및 Linux 컨테이너 테스트 350개 통과
+
+3. 제조 현장 정밀 조립 및 설비 OP 실무 (총 5년 9개월)
+- 정우(2년 1개월) · 정빈산업(8개월): 자동차 헤드램프 정밀 조립(총 2년 9개월) / 작업 표준 준수 및 팀 협업 생산
+- 현대제철(3개월) · LG디스플레이(7개월): 가스설비 확인·보수 및 디스플레이 라인 설비 OP
+- 유피티(2년 2개월): 자동차 바닥재 발포 생산(산업기능요원 복무 만료) / 보유자격: 승강기기능사, 화학물질취급관리_L3</pre>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="no-print border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 py-6">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+      <div>© 2026 윤명수 · Robotics Assembly &amp; Production Technical Portfolio</div>
+      <div class="font-mono">Built with STAR-L &amp; Troubleshooting Deep-Dive Framework</div>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div id="projectModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-slate-950/75 modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="relative w-full max-w-4xl max-h-[90vh] overflow-y-auto rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-2xl">
+      <div class="sticky top-0 z-10 flex items-center justify-between gap-4 px-5 sm:px-7 py-4 border-b border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur">
+        <div>
+          <div id="modalCategory" class="text-[11px] font-mono font-semibold text-cyan-600 dark:text-cyan-400 uppercase tracking-wider"></div>
+          <h3 id="modalTitle" class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white mt-0.5"></h3>
+        </div>
+        <button id="closeModalBtn" type="button" aria-label="모달 닫기" class="p-2 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div id="modalBody" class="p-5 sm:p-7 space-y-6"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2 px-4 py-3 rounded-xl bg-slate-900 dark:bg-cyan-600 text-white text-xs sm:text-sm font-medium shadow-lg border border-slate-700 dark:border-cyan-400">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 dark:text-white"></i>
+    <span id="toastMessage">복사되었습니다.</span>
+  </div>
+
+  <script>
+    const PROJECTS = [
+      {
+        id: 'digital-twin-b',
+        category: 'plc',
+        categoryLabel: 'PLC · DIGITAL TWIN · EOL INSPECTION',
+        badgeColor: 'cyan',
+        title: '배터리 팩 후공정 디지털 트윈',
+        subtitle: '4S/6S 배터리 팩 에이징 · 종합 특성검사 · 2층 분류 자동화 라인 통합 연동',
+        period: '2026 하반기 (부산인력개발원)',
+        team: '6인 팀 · 46 커밋',
+        repoUrl: 'https://github.com/intel7-team2/digital-twin-b',
+        metrics: [
+          { label: 'PLC 래더 규모', value: '291회로 / 2,889스텝' },
+          { label: 'OPC 태그 수', value: '634 태그 (OPC DA)' },
+          { label: '연동 검증', value: '실제 PLC 6팩 통과' }
+        ],
+        stack: ['Mitsubishi GX Works2', 'Factory I/O', 'Pro-face WinGP', 'MX OPC Server', 'MC Protocol 3E', 'Python', 'SQLite'],
+        summary: '1층 검사 라인(RFID·크레인·AS/RS 24칸·OCV/IR/온도 검사)과 2층 분류 라인(픽앤플레이스·팔레타이저)을 PLC·HMI·Python 계측 엔진·공유 DB로 통합 검증한 프로젝트입니다.',
+        roboticsRelevance: '로봇 조립 후 출하 전 특성검사(EOL), 컨베이어·팔레타이저 자동화 설비, 비상정지 인터록 및 HMI 알람 대응 역량과 직결됩니다.',
+        architectureSvg: `
+          <svg viewBox="0 0 760 210" class="w-full h-auto rounded-xl bg-slate-950 p-3 border border-slate-800" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="arrowC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#22d3ee" />
+              </marker>
+            </defs>
+            <text x="16" y="22" fill="#94a3b8" font-size="11" font-family="JetBrains Mono, monospace">1F INSPECTION LINE (4S/6S BATTERY PACK) &amp; 2F SORTING</text>
+            <rect x="16" y="36" width="120" height="52" rx="8" fill="#0f172a" stroke="#06b6d4" stroke-width="1.5"/>
+            <text x="76" y="58" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="bold">입고 · RFID ①</text>
+            <text x="76" y="75" text-anchor="middle" fill="#94a3b8" font-size="10">4S/6S 비전 대조</text>
+
+            <line x1="136" y1="62" x2="164" y2="62" stroke="#22d3ee" stroke-width="1.5" marker-end="url(#arrowC)"/>
+
+            <rect x="168" y="36" width="142" height="52" rx="8" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5"/>
+            <text x="239" y="58" text-anchor="middle" fill="#fef3c7" font-size="11" font-weight="bold">관통형 AS/RS 24칸</text>
+            <text x="239" y="75" text-anchor="middle" fill="#fcd34d" font-size="10">발열 시 우선인출·LOCK 20s</text>
+
+            <line x1="310" y1="62" x2="338" y2="62" stroke="#22d3ee" stroke-width="1.5" marker-end="url(#arrowC)"/>
+
+            <rect x="342" y="36" width="146" height="52" rx="8" fill="#0f172a" stroke="#06b6d4" stroke-width="1.5"/>
+            <text x="415" y="58" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="bold">메인·재검사 (RFID ②③)</text>
+            <text x="415" y="75" text-anchor="middle" fill="#94a3b8" font-size="10">OCV ΔV · IR · 온도 판정</text>
+
+            <line x1="488" y1="62" x2="516" y2="62" stroke="#22d3ee" stroke-width="1.5" marker-end="url(#arrowC)"/>
+
+            <rect x="520" y="36" width="224" height="52" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+            <text x="632" y="58" text-anchor="middle" fill="#d1fae5" font-size="11" font-weight="bold">E1 → 2F 픽앤플레이스 · 팔레타이저</text>
+            <text x="632" y="75" text-anchor="middle" fill="#6ee7b7" font-size="10">NG 벨트 분리 / GOOD 2개=1팔레트</text>
+
+            <rect x="16" y="124" width="230" height="64" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2"/>
+            <text x="131" y="146" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="bold">Mitsubishi GX Works2 (plc/v3)</text>
+            <text x="131" y="164" text-anchor="middle" fill="#cbd5e1" font-size="10">291회로 · 2,889스텝 · 1500~19FF</text>
+            <text x="131" y="179" text-anchor="middle" fill="#94a3b8" font-size="9">MX OPC Server (634태그) / Modbus TCP</text>
+
+            <rect x="270" y="124" width="220" height="64" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="1.2"/>
+            <text x="380" y="146" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="bold">Pro-face WinGP HMI</text>
+            <text x="380" y="164" text-anchor="middle" fill="#cbd5e1" font-size="10">hmi_mc_relay.py (MC 3E, :5000)</text>
+            <text x="380" y="179" text-anchor="middle" fill="#94a3b8" font-size="9">Q/QnA Series Ethernet 드라이버</text>
+
+            <rect x="514" y="124" width="230" height="64" rx="8" fill="#1e293b" stroke="#34d399" stroke-width="1.2"/>
+            <text x="629" y="146" text-anchor="middle" fill="#34d399" font-size="11" font-weight="bold">Python 계측 엔진 &amp; 공유 DB</text>
+            <text x="629" y="164" text-anchor="middle" fill="#cbd5e1" font-size="10">measurement_engine.py · inspection.db</text>
+            <text x="629" y="179" text-anchor="middle" fill="#94a3b8" font-size="9">1 PASS·2 RETEST·3 ΔV·4 IR·5 TEMP</text>
+
+            <line x1="246" y1="156" x2="268" y2="156" stroke="#22d3ee" stroke-width="1.5" marker-end="url(#arrowC)"/>
+            <line x1="490" y1="156" x2="512" y2="156" stroke="#22d3ee" stroke-width="1.5" marker-end="url(#arrowC)"/>
+            <line x1="131" y1="124" x2="131" y2="92" stroke="#22d3ee" stroke-width="1.2" stroke-dasharray="4 3"/>
+            <line x1="629" y1="124" x2="415" y2="92" stroke="#34d399" stroke-width="1.2" stroke-dasharray="4 3"/>
+          </svg>
+        `,
+        starl: {
+          S: '4S/6S 배터리 팩의 에이징 → 종합 특성검사(OCV ΔV·IR·온도) → 2층 분류 후공정을 실물 구축 전 가상 환경에서 검증하고, 전처리 라인(Project C)과 공유 DB로 연결할 필요가 있었습니다.',
+          T: '1층 검사 라인(RFID ①②③, 크레인 A/B, 관통형 AS/RS 24칸, TT1~TT5, 메인/재검사기, 엘리베이터 E1)과 2층 분류 라인(픽앤플레이스, NG/박스 벨트, 팔레타이저)을 PLC·HMI·Python 계측 엔진·DB로 통합 연동 검증하는 과제를 수행했습니다.',
+          A: 'Mitsubishi GX Works2(plc/v3: 291회로, 2,889스텝, 디바이스 1500~19FF)로 시퀀스와 발열 팩 우선 인출·칸 LOCK 20초 인터록을 구성했습니다. MX OPC Server(634태그), Modbus TCP, MC 프로토콜 3E 중계(hmi_mc_relay.py)로 Pro-face WinGP HMI와 Python 계측 엔진(measurement_engine.py) 및 SQLite(inspection.db)를 연결하고 5종 판정 코드(1 PASS~5 NG-TEMP)를 연동했습니다.',
+          R: 'plc/v3 래더(291회로, 2,889스텝) 기준으로 실제 PLC 6팩 연속 시나리오, 비상정지, WinGP HMI, Python 계측 엔진(serve), 공유 DB 전 구간 연동 검증을 통과했습니다.',
+          L: '로봇 조립생산 현장의 EOL 특성검사, 지그 인터록, 팔레타이징 라인이 PLC 디바이스와 통신 프로토콜로 어떻게 제어되는지 체득하여 설비 알람 분석 및 생산기술팀 협업 역량을 확보했습니다.'
+        },
+        troubleshooting: [
+          {
+            title: 'Pro-face WinGP HMI 드라이버 호환성으로 인한 통신 불가 해결',
+            symptom: 'Pro-face WinGP HMI와 Python 중계 서버(hmi_mc_relay.py, 127.0.0.1:5000) 간 PLC 디바이스 읽기/쓰기 연동 실패.',
+            cause: 'WinGP에 설정된 "Q Series QnU CPU Ethernet" 드라이버가 MELSOFT 전용 프로토콜을 사용하여 MC 프로토콜 3E 바이너리 중계 서버와 호환되지 않음.',
+            solution: 'HMI 통신 드라이버를 MC 프로토콜 3E 바이너리를 지원하는 "Q/QnA Series Ethernet" 드라이버로 전환하고, WinGP 체험판 3시간 제한을 고려한 시연 재실행 절차를 문서화.',
+            impact: 'GX Simulator2 ↔ WinGP HMI ↔ Python 계측 엔진 간 실시간 상태 표시 및 제어 신호 연동 검증 통과.'
+          },
+          {
+            title: '시뮬레이터 지연 대비 즉시정지 분리 및 박스 벨트 걸림 알람 설계',
+            symptom: 'Factory I/O 환경에서 응답 지연 시 현장 즉시정지 반응이 늦어지거나, 2층 박스 벨트에서 상자가 간헐적으로 걸리는 현상 및 배치 끝 잔여 1팔레트 체류 발생.',
+            cause: '물리 시뮬레이터 틱 지연 및 2개=1팔레트 적재 조건으로 인한 예외 케이스.',
+            solution: '현장 즉시정지(fio_interlock.py)를 중계 프로그램에 분리 배치하고, 박스 벨트 걸림 시 30초 지연 알람(M1958)을 발생시키며 배치 끝 1개 팔레트는 6분 대기 후 자동 배출하도록 인터록 보완.',
+            impact: '비상정지 및 예외 상황(걸림·배치 끝)까지 포함한 6팩 연속 시나리오 안정화 달성.'
+          }
+        ]
+      },
+      {
+        id: 'smart-parking-ai',
+        category: 'ai',
+        categoryLabel: 'AI VISION · FASTAPI · DOCKER',
+        badgeColor: 'amber',
+        title: 'AI 기반 다중 주차장 통합관제 시스템',
+        subtitle: 'LED 모의 화재 인식 AI 개발(3팀) 및 요금·모의결제·매출 집계 백엔드 구현',
+        period: '2026.11.02 ~ 2026.11.13 (2주)',
+        team: '6인 팀 · 611 커밋 · 기여자 10명',
+        repoUrl: 'https://github.com/intel7-smart-parking-ai/smart-parking-ai',
+        metrics: [
+          { label: '컨테이너 테스트', value: '350개 전원 통과' },
+          { label: '협업 규모', value: '6인 / 611 커밋' },
+          { label: '시스템 구성', value: '실물 2곳 + 가상 1곳' }
+        ],
+        stack: ['Python 3.11', 'FastAPI', 'SQLite', 'Computer Vision AI', 'React + Vite', 'Docker Compose', 'Nginx'],
+        summary: '실물 주차장 A·B(카메라 2대, 미니카 24대)와 가상 주차장 C를 통합 관제하는 시스템에서 LED 화재 인식 AI(3팀 공동)와 요금·결제·매출 모듈(단독)을 구현했습니다.',
+        roboticsRelevance: '스마트 팩토리의 AI 비전 외관·LED 상태등 이상 감지 검사 및 생산/품질 이력 백엔드(MES) 데이터 정합성 협업에 활용됩니다.',
+        architectureSvg: `
+          <svg viewBox="0 0 760 190" class="w-full h-auto rounded-xl bg-slate-950 p-3 border border-slate-800" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="arrowA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#f59e0b" />
+              </marker>
+            </defs>
+            <text x="16" y="22" fill="#94a3b8" font-size="11" font-family="JetBrains Mono, monospace">SMART PARKING AI PIPELINE (MY CONTRIBUTION HIGHLIGHTED)</text>
+            <rect x="16" y="42" width="150" height="62" rx="8" fill="#0f172a" stroke="#64748b" stroke-width="1.5"/>
+            <text x="91" y="66" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="bold">단일 공통 영상 입력</text>
+            <text x="91" y="84" text-anchor="middle" fill="#94a3b8" font-size="10">실물 A·B 카메라 2대</text>
+
+            <line x1="166" y1="73" x2="196" y2="73" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#arrowA)"/>
+
+            <rect x="200" y="34" width="175" height="78" rx="8" fill="#1c1917" stroke="#f59e0b" stroke-width="2"/>
+            <text x="287" y="56" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="bold">★ LED 모의 화재 AI (3팀)</text>
+            <text x="287" y="74" text-anchor="middle" fill="#fde68a" font-size="10">수집→라벨링→학습→연동</text>
+            <text x="287" y="92" text-anchor="middle" fill="#94a3b8" font-size="9">+ 차량탐지 · 번호스티커(10~99)</text>
+
+            <line x1="375" y1="73" x2="405" y2="73" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#arrowA)"/>
+
+            <rect x="409" y="34" width="175" height="78" rx="8" fill="#082f49" stroke="#06b6d4" stroke-width="2"/>
+            <text x="496" y="56" text-anchor="middle" fill="#22d3ee" font-size="11" font-weight="bold">★ FastAPI · Billing 모듈</text>
+            <text x="496" y="74" text-anchor="middle" fill="#bae6fd" font-size="10">요금계산 · 모의결제 · 매출집계</text>
+            <text x="496" y="92" text-anchor="middle" fill="#94a3b8" font-size="9">SQLite DB · 가상주차장 C 통합</text>
+
+            <line x1="584" y1="73" x2="614" y2="73" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#arrowA)"/>
+
+            <rect x="618" y="42" width="126" height="62" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+            <text x="681" y="66" text-anchor="middle" fill="#d1fae5" font-size="11" font-weight="bold">Nginx · React</text>
+            <text x="681" y="84" text-anchor="middle" fill="#6ee7b7" font-size="10">대시보드 · LLM 챗봇</text>
+
+            <rect x="16" y="132" width="728" height="40" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+            <text x="380" y="156" text-anchor="middle" fill="#cbd5e1" font-size="11" font-family="JetBrains Mono, monospace">Docker Compose (3 Services Healthy) · Nginx :80 /admin/ · Linux Container 350 Tests Passed</text>
+          </svg>
+        `,
+        starl: {
+          S: '재료비 300,000원 한도 내 2주 동안 실물 주차장 A·B(카메라 2대, 미니카 24대)와 가상 주차장 C를 통합하고, 차량 탐지·번호 인식·화재 감지·요금 정산을 하나의 관제 시스템으로 구축해야 했습니다.',
+          T: '6인 팀에서 AI 모델 개발 3팀(2인 공동)으로 LED 모의 화재 인식 AI 전 주기를 맡고, 개인 추가 업무로 주차요금 계산·모의 결제·일/월 매출 집계(backend/app/billing/) 백엔드를 담당했습니다.',
+          A: '빨간 LED 점등 모의 화재 데이터셋을 직접 수집·라벨링하고 학습·테스트·개선을 거쳐 공통 영상 입력 모듈에 연동했습니다. 또한 Python 3.11·FastAPI·SQLite 기반으로 이용 시간별 요금 계산, 모의 결제/취소, 일·월 매출 집계 API를 구현해 Nginx·React 대시보드와 연결했습니다.',
+          R: 'Docker 이미지 빌드, 3개 서비스 healthy 상태, Nginx 연동, 재시작 후 데이터 보존 확인 및 Linux 컨테이너 자동화 테스트 350개 전원 통과를 달성했습니다.',
+          L: '비전 AI의 데이터 품질 관리(수집→라벨링→연동)와 DB 근거 기반 데이터 처리 원칙을 체득하여, 제조 현장의 비전 검사 공정 및 MES 데이터 정합성 협업에 활용할 수 있는 기반을 마련했습니다.'
+        },
+        troubleshooting: [
+          {
+            title: '다중 AI 모듈의 카메라 자원 경합 및 관제 데이터 불일치 방지',
+            symptom: '차량 탐지·번호 스티커 인식·LED 화재 감지 AI가 실물 카메라 2대를 각각 열 경우 장치 충돌과 프레임 손실 위험이 발생하며, 대시보드/챗봇이 비확정 값을 추정할 우려 존재.',
+            cause: '카메라 하드웨어 접근 제어 부재 및 클라이언트-분석 모듈 간 직접 결합 구조.',
+            solution: '단일 공통 영상 입력 모듈(backend/app/camera/)에서 프레임을 통합 분배하도록 아키텍처를 일원화하고, 사용자 웹·관리자 대시보드·LLM 챗봇은 FastAPI 공식 API와 SQLite DB에 확정 저장된 데이터만 조회하도록 강제.',
+            impact: 'Docker 3개 서비스 통합 환경에서 재시작 후 데이터 보존 검증 및 350개 Linux 컨테이너 테스트 전원 통과.'
+          }
+        ]
+      },
+      {
+        id: 'field-assembly-op',
+        category: 'field',
+        categoryLabel: 'PRECISION ASSEMBLY · EQUIPMENT OP',
+        badgeColor: 'emerald',
+        title: '자동차 정밀 조립 및 다중 제조 설비 OP',
+        subtitle: '정우 · 정빈산업(헤드램프 조립) · LG디스플레이 · 현대제철 · 유피티 현장 실무',
+        period: '2018.08 ~ 2026.02 (총 5년 9개월)',
+        team: '5개 제조 현장 완수 (중도 이탈 0건)',
+        repoUrl: '',
+        metrics: [
+          { label: '총 제조 실무', value: '5년 9개월' },
+          { label: '헤드램프 조립', value: '2년 9개월' },
+          { label: '설비 OP·보수', value: '10개월 (LGD·현대제철)' }
+        ],
+        stack: ['자동차 헤드램프 조립', '기계조작', '디스플레이 설비OP', '가스설비 확인·보수', '승강기기능사', '화학물질취급관리_L3'],
+        summary: '자동차 전장 부품 정밀 조립과 대형 디스플레이·제철소 설비 오퍼레이션 및 보수를 거치며 현장 표준 준수, 협업, 안전 관리 역량을 다진 실무 경력입니다.',
+        roboticsRelevance: '로봇 본체·구동계·전장품 조립 라인에 별도 적응 기간 없이 투입되어 안정적인 품질과 택타임을 유지할 수 있는 직접적 현장 기반입니다.',
+        architectureSvg: `
+          <svg viewBox="0 0 760 155" class="w-full h-auto rounded-xl bg-slate-950 p-3 border border-slate-800" xmlns="http://www.w3.org/2000/svg">
+            <text x="16" y="22" fill="#94a3b8" font-size="11" font-family="JetBrains Mono, monospace">5Y 9M MANUFACTURING CAREER PROGRESSION TO ROBOTICS ASSEMBLY</text>
+            <rect x="16" y="42" width="132" height="76" rx="8" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/>
+            <text x="82" y="64" text-anchor="middle" fill="#e2e8f0" font-size="11" font-weight="bold">유피티 (2년 2개월)</text>
+            <text x="82" y="82" text-anchor="middle" fill="#94a3b8" font-size="10">바닥재 발포 생산</text>
+            <text x="82" y="100" text-anchor="middle" fill="#64748b" font-size="9">산업기능요원 만료</text>
+
+            <rect x="164" y="42" width="132" height="76" rx="8" fill="#0f172a" stroke="#06b6d4" stroke-width="1.4"/>
+            <text x="230" y="64" text-anchor="middle" fill="#22d3ee" font-size="11" font-weight="bold">LG디스플레이 (7개월)</text>
+            <text x="230" y="82" text-anchor="middle" fill="#cbd5e1" font-size="10">설비 OP</text>
+            <text x="230" y="100" text-anchor="middle" fill="#94a3b8" font-size="9">정밀 자동화 라인</text>
+
+            <rect x="312" y="42" width="164" height="76" rx="8" fill="#1c1917" stroke="#f59e0b" stroke-width="2"/>
+            <text x="394" y="64" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="bold">정우·정빈산업 (2년 9개월)</text>
+            <text x="394" y="82" text-anchor="middle" fill="#fde68a" font-size="10">헤드램프 정밀 조립</text>
+            <text x="394" y="100" text-anchor="middle" fill="#94a3b8" font-size="9">광학·전장 부품 기계조작</text>
+
+            <rect x="492" y="42" width="122" height="76" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1.4"/>
+            <text x="553" y="64" text-anchor="middle" fill="#34d399" font-size="11" font-weight="bold">현대제철 (3개월)</text>
+            <text x="553" y="82" text-anchor="middle" fill="#cbd5e1" font-size="10">가스설비 확인·보수</text>
+            <text x="553" y="100" text-anchor="middle" fill="#94a3b8" font-size="9">안전 점검·예방보전</text>
+
+            <rect x="630" y="42" width="114" height="76" rx="8" fill="#082f49" stroke="#38bdf8" stroke-width="1.8"/>
+            <text x="687" y="64" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="bold">부산인력개발원</text>
+            <text x="687" y="82" text-anchor="middle" fill="#e0f2fe" font-size="10">PLC · 로봇 · AI</text>
+            <text x="687" y="100" text-anchor="middle" fill="#7dd3fc" font-size="9">3개 융합 프로젝트</text>
+          </svg>
+        `,
+        starl: {
+          S: '자동차 전장 부품(헤드램프·바닥재) 양산 라인과 디스플레이·제철소 대형 설비 현장에서 높은 조립 정밀도와 무재해 설비 가동이 동시에 요구되는 환경이었습니다.',
+          T: '정우(2년 1개월)·정빈산업(8개월)에서 자동차 헤드램프 조립, 유피티(2년 2개월)에서 바닥재 발포 생산, LG디스플레이(7개월)에서 설비 OP, 현대제철(3개월)에서 가스설비 확인·보수 업무를 맡았습니다.',
+          A: '정밀 광학·전장 부품인 헤드램프 조립 공정에서 작업 표준(SOP)과 체결 품질을 철저히 지키며 팀원들과 협업했습니다. 설비 OP 및 가스설비 보수 현장에서는 화학물질취급관리_L3와 승강기기능사 지식을 바탕으로 이상 징후 점검과 안전 절차를 준수했습니다.',
+          R: '총 5년 9개월간 5개 제조 현장에서 산업기능요원 복무 만료 및 계약 기간 만료까지 중도 이탈 없이 성실히 완수하며 현장 신뢰도와 멀티 공정 적응력을 입증했습니다.',
+          L: '현장 조립 숙련도와 설비 보수 감각에 영진전문대 반도체전자계열(4.12/4.5) 및 부산인력개발원 PLC·로봇·AI 교육을 결합함으로써, 로보틱스 조립생산과 자동화 설비 대응을 함께 수행하는 인재로 도약했습니다.'
+        },
+        troubleshooting: [
+          {
+            title: '이종 제조 현장(조립·디스플레이·플랜트) 전환 시 공정 규율 및 안전 리스크 대응',
+            symptom: '자동차 부품 조립, 디스플레이 클린룸 설비 OP, 제철소 가스설비 보수 등 상이한 작업 환경과 안전 규정을 단기간에 숙지해야 하는 과제.',
+            cause: '산업군별로 설비 구조, 취급 위험물, 품질 허용 오차가 크게 다름.',
+            solution: '전기전자·반도체 전공 기초와 국가기술자격(승강기기능사, 화학물질취급관리_L3)을 토대로 각 현장의 설비 점검표와 작업 표준을 체계적으로 습득하고 선임·팀원과의 적극적 소통으로 업무 안정화.',
+            impact: '5개 사업장 총 5년 9개월 전 기간 계약·복무 만료 완수 및 로보틱스 조립생산 직무로의 매끄러운 역량 확장.'
+          }
+        ]
+      }
+    ];
+
+    const state = {
+      filter: 'all',
+      careerTab: 'work',
+      activeModalId: null
+    };
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const msgEl = document.getElementById('toastMessage');
+      msgEl.textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2400);
+    }
+
+    function initTheme() {
+      let saved = 'light';
+      try {
+        const stored = localStorage.getItem('ym_portfolio_theme_v2');
+        if (stored === 'light' || stored === 'dark') saved = stored;
+      } catch (e) {}
+      document.documentElement.classList.toggle('dark', saved === 'dark');
+    }
+
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      try {
+        localStorage.setItem('ym_portfolio_theme_v2', isDark ? 'dark' : 'light');
+      } catch (e) {}
+    }
+
+    function renderProjects() {
+      const grid = document.getElementById('projectGrid');
+      const filtered = state.filter === 'all'
+        ? PROJECTS
+        : PROJECTS.filter(p => p.category === state.filter);
+
+      grid.innerHTML = filtered.map(p => {
+        const accentClasses = p.badgeColor === 'cyan'
+          ? 'text-cyan-600 dark:text-cyan-400 bg-cyan-500/10 border-cyan-500/30'
+          : p.badgeColor === 'amber'
+            ? 'text-amber-600 dark:text-amber-400 bg-amber-500/10 border-amber-500/30'
+            : 'text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 border-emerald-500/30';
+
+        return `
+          <article class="print-break-avoid group flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-carddark p-6 shadow-sm hover:border-cyan-500/60 hover:shadow-md transition-all">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-block px-2.5 py-1 rounded-md text-[11px] font-mono font-semibold border ${accentClasses}">${p.categoryLabel}</span>
+                <span class="text-[11px] font-medium tabular-nums text-slate-500 dark:text-slate-400">${p.period}</span>
+              </div>
+
+              <div>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors">${p.title}</h3>
+                <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">${p.subtitle}</p>
+              </div>
+
+              <div class="grid grid-cols-3 gap-2">
+                ${p.metrics.map(m => `
+                  <div class="rounded-lg bg-slate-50 dark:bg-slate-900/70 border border-slate-200/80 dark:border-slate-800 p-2.5">
+                    <div class="text-[10px] text-slate-500 dark:text-slate-400 truncate">${m.label}</div>
+                    <div class="text-xs font-bold tabular-nums text-slate-900 dark:text-white mt-0.5 leading-tight">${m.value}</div>
+                  </div>
+                `).join('')}
+              </div>
+
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${p.summary}</p>
+
+              <div class="rounded-xl bg-cyan-500/5 border border-cyan-500/20 p-3 text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
+                <strong class="text-cyan-700 dark:text-cyan-300">로보틱스 조립생산 연결점:</strong> ${p.roboticsRelevance}
+              </div>
+
+              <div class="flex flex-wrap gap-1.5">
+                ${p.stack.map(s => `<span class="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-[11px] font-medium text-slate-700 dark:text-slate-300">${s}</span>`).join('')}
+              </div>
+            </div>
+
+            <div class="mt-5 pt-4 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between gap-2">
+              <button type="button" data-open-modal="${p.id}" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-cyan-600 dark:text-cyan-400 hover:underline">
+                <span>STAR-L &amp; 트러블슈팅 상세 보기</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+              ${p.repoUrl ? `
+                <a href="${p.repoUrl}" target="_blank" rel="noopener noreferrer" aria-label="GitHub 저장소 열기" class="p-1.5 rounded-lg text-slate-500 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                  <i data-lucide="github" class="w-4 h-4"></i>
+                </a>
+              ` : ''}
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function openProjectModal(projectId) {
+      const p = PROJECTS.find(item => item.id === projectId);
+      if (!p) return;
+      state.activeModalId = projectId;
+
+      document.getElementById('modalCategory').textContent = p.categoryLabel;
+      document.getElementById('modalTitle').textContent = p.title;
+
+      const starItems = [
+        { key: 'S', label: 'Situation (배경 및 문제 정의)', text: p.starl.S },
+        { key: 'T', label: 'Task (담당 역할 및 목표)', text: p.starl.T },
+        { key: 'A', label: 'Action (기술적 실행 & 아키텍처)', text: p.starl.A },
+        { key: 'R', label: 'Result (검증된 정량 성과)', text: p.starl.R },
+        { key: 'L', label: 'Learning (로보틱스 직무 인사이트)', text: p.starl.L }
+      ];
+
+      document.getElementById('modalBody').innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+          <div class="flex flex-wrap items-center gap-3">
+            <span class="tabular-nums font-medium">기간: ${p.period}</span>
+            <span>·</span>
+            <span>${p.team}</span>
+          </div>
+          ${p.repoUrl ? `
+            <a href="${p.repoUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 dark:bg-slate-800 text-white font-mono text-xs hover:bg-slate-700 transition-colors">
+              <i data-lucide="github" class="w-3.5 h-3.5"></i>
+              <span>GitHub 저장소 바로가기</span>
+              <i data-lucide="external-link" class="w-3 h-3"></i>
+            </a>
+          ` : ''}
+        </div>
+
+        <div class="space-y-2">
+          <div class="text-xs font-mono font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider">SYSTEM ARCHITECTURE &amp; FLOW</div>
+          ${p.architectureSvg}
+        </div>
+
+        <div class="space-y-3">
+          <div class="text-xs font-mono font-semibold text-cyan-600 dark:text-cyan-400 uppercase tracking-wider">STAR-L CASE STUDY</div>
+          <div class="space-y-2.5">
+            ${starItems.map(item => `
+              <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-950/60 p-4 flex gap-3.5">
+                <div class="w-7 h-7 rounded-lg bg-cyan-500/15 text-cyan-700 dark:text-cyan-300 font-mono font-bold text-sm flex items-center justify-center shrink-0">${item.key}</div>
+                <div class="space-y-1">
+                  <div class="text-xs font-bold text-slate-900 dark:text-white">${item.label}</div>
+                  <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${item.text}</p>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+
+        <div class="space-y-3">
+          <div class="text-xs font-mono font-semibold text-amber-600 dark:text-amber-400 uppercase tracking-wider">TROUBLESHOOTING DEEP-DIVE</div>
+          <div class="space-y-3">
+            ${p.troubleshooting.map((ts, idx) => `
+              <div class="rounded-xl border border-amber-500/30 bg-amber-500/5 p-4 space-y-2.5">
+                <div class="font-bold text-sm text-slate-900 dark:text-white flex items-center gap-2">
+                  <span class="px-2 py-0.5 rounded bg-amber-500/20 text-amber-700 dark:text-amber-300 font-mono text-xs">CASE ${idx + 1}</span>
+                  <span>${ts.title}</span>
+                </div>
+                <dl class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm">
+                  <div class="rounded-lg bg-white/80 dark:bg-slate-900/80 p-3 border border-slate-200/80 dark:border-slate-800">
+                    <dt class="text-xs font-semibold text-rose-600 dark:text-rose-400">문제 증상 (Symptom)</dt>
+                    <dd class="text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">${ts.symptom}</dd>
+                  </div>
+                  <div class="rounded-lg bg-white/80 dark:bg-slate-900/80 p-3 border border-slate-200/80 dark:border-slate-800">
+                    <dt class="text-xs font-semibold text-amber-600 dark:text-amber-400">원인 분석 (Root Cause)</dt>
+                    <dd class="text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">${ts.cause}</dd>
+                  </div>
+                  <div class="rounded-lg bg-white/80 dark:bg-slate-900/80 p-3 border border-slate-200/80 dark:border-slate-800">
+                    <dt class="text-xs font-semibold text-cyan-600 dark:text-cyan-400">해결 조치 (Solution)</dt>
+                    <dd class="text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">${ts.solution}</dd>
+                  </div>
+                  <div class="rounded-lg bg-white/80 dark:bg-slate-900/80 p-3 border border-slate-200/80 dark:border-slate-800">
+                    <dt class="text-xs font-semibold text-emerald-600 dark:text-emerald-400">검증 &amp; 결과 (Impact)</dt>
+                    <dd class="text-slate-600 dark:text-slate-300 mt-1 leading-relaxed">${ts.impact}</dd>
+                  </div>
+                </dl>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+
+      const modal = document.getElementById('projectModal');
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function closeProjectModal() {
+      state.activeModalId = null;
+      document.getElementById('projectModal').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    function setCareerTab(tab) {
+      state.careerTab = tab;
+      const workPanel = document.getElementById('panelWork');
+      const eduPanel = document.getElementById('panelEdu');
+      const workBtn = document.getElementById('tabWorkBtn');
+      const eduBtn = document.getElementById('tabEduBtn');
+
+      const activeCls = ['bg-white', 'dark:bg-slate-900', 'text-cyan-700', 'dark:text-cyan-300', 'shadow-sm'];
+      const inactiveCls = ['text-slate-600', 'dark:text-slate-400'];
+
+      if (tab === 'work') {
+        workPanel.classList.remove('hidden');
+        eduPanel.classList.add('hidden');
+        workBtn.classList.add(...activeCls);
+        workBtn.classList.remove(...inactiveCls);
+        eduBtn.classList.remove(...activeCls);
+        eduBtn.classList.add(...inactiveCls);
+      } else {
+        workPanel.classList.add('hidden');
+        eduPanel.classList.remove('hidden');
+        eduBtn.classList.add(...activeCls);
+        eduBtn.classList.remove(...inactiveCls);
+        workBtn.classList.remove(...activeCls);
+        workBtn.classList.add(...inactiveCls);
+      }
+    }
+
+    function copyResumeBrief() {
+      const text = document.getElementById('resumeBriefText').textContent;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          showToast('1장 경력기술서 요약이 클립보드에 복사되었습니다.');
+        }).catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('1장 경력기술서 요약이 클립보드에 복사되었습니다.');
+      } catch (e) {
+        showToast('텍스트를 직접 선택해 복사해 주세요.');
+      }
+      document.body.removeChild(ta);
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      initTheme();
+      renderProjects();
+      if (window.lucide) window.lucide.createIcons();
+
+      document.getElementById('themeToggleBtn').addEventListener('click', toggleTheme);
+      document.getElementById('printBtn').addEventListener('click', () => window.print());
+      document.getElementById('copyBriefBtn').addEventListener('click', copyResumeBrief);
+
+      document.getElementById('scrollToBriefBtn').addEventListener('click', () => {
+        document.getElementById('resume-brief').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      const mobileMenu = document.getElementById('mobileMenu');
+      document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+      });
+
+      document.getElementById('projectFilters').addEventListener('click', (e) => {
+        const btn = e.target.closest('.filter-chip');
+        if (!btn) return;
+        state.filter = btn.dataset.filter;
+        document.querySelectorAll('.filter-chip').forEach(chip => {
+          const isActive = chip.dataset.filter === state.filter;
+          chip.classList.toggle('bg-cyan-600', isActive);
+          chip.classList.toggle('text-white', isActive);
+          chip.classList.toggle('border-cyan-600', isActive);
+          chip.classList.toggle('bg-white', !isActive);
+          chip.classList.toggle('dark:bg-slate-900', !isActive);
+          chip.classList.toggle('text-slate-600', !isActive);
+          chip.classList.toggle('dark:text-slate-300', !isActive);
+          chip.classList.toggle('border-slate-300', !isActive);
+          chip.classList.toggle('dark:border-slate-700', !isActive);
+        });
+        renderProjects();
+      });
+
+      document.getElementById('projectGrid').addEventListener('click', (e) => {
+        const trigger = e.target.closest('[data-open-modal]');
+        if (trigger) {
+          openProjectModal(trigger.dataset.openModal);
+        }
+      });
+
+      document.getElementById('closeModalBtn').addEventListener('click', closeProjectModal);
+      document.getElementById('projectModal').addEventListener('click', (e) => {
+        if (e.target.id === 'projectModal') closeProjectModal();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && state.activeModalId) closeProjectModal();
+      });
+
+      document.getElementById('tabWorkBtn').addEventListener('click', () => setCareerTab('work'));
+      document.getElementById('tabEduBtn').addEventListener('click', () => setCareerTab('edu'));
+    });
+  </script>
+</body>
+</html>
