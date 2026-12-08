@@ -1,0 +1,28 @@
+﻿Modbus TCP Server 192.168.0.213:502  Slave ID 1
+
+TAG            영역                주소    의미
+Pusher1_Front  Discrete Input    0     푸셔1 전진 리밋
+Pusher1_Back   Discrete Input    1     푸셔1 후진 리밋
+Pusher2_Front  Discrete Input    2     푸셔2 전진 리밋
+Pusher2_Back   Discrete Input    3     푸셔2 후진 리밋
+Start_PB       Discrete Input    4     시작 버튼 (NO, 누르면 1)
+Stop_PB        Discrete Input    5     정지 버튼 (NC, 누르면 0)
+Reset_PB       Discrete Input    6     리셋 버튼 (NO, 누르면 1)
+EStop          Discrete Input    7     비상정지 (NC, 누르면 0)
+Vision1        Input Register    0     비전1 품목값 0~9
+Vision2        Input Register    1     비전2 품목값 0~9
+Emitter        Coil              0     제품 투입
+Conv_Main      Coil              1     메인 벨트(직진 배출 포함)
+Conv_Branch1   Coil              2     분기 1 벨트(불량)
+Conv_Branch2   Coil              3     분기 2 벨트(정상 파랑)
+Pusher1        Coil              4     푸셔1 전진(0=후진)
+Pusher2        Coil              5     푸셔2 전진(0=후진)
+Remover1       Coil              6     분기 1 제거(불량)
+Remover2       Coil              7     분기 2 제거(정상 파랑)
+Remover3       Coil              8     직진 제거(정상 초록)
+Start_Lamp     Coil              9     시작 램프
+Stop_Lamp      Coil              10    정지 램프
+Reset_Lamp     Coil              11    리셋(고장) 램프
+Disp_Defect    Holding Register  0     불량 수량
+Disp_Blue      Holding Register  1     정상 파랑 수량
+Disp_Green     Holding Register  2     정상 초록 수량
